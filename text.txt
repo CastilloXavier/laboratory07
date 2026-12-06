@@ -1,0 +1,37 @@
+[
+  { "id": 1,  "categoria": "concurrencia", "texto": "Una goroutine es una función que se ejecuta de forma concurrente y se lanza anteponiendo la palabra clave go a la llamada." },
+  { "id": 2,  "categoria": "concurrencia", "texto": "Los canales permiten que las goroutines se comuniquen enviando y recibiendo valores de un tipo concreto de forma segura." },
+  { "id": 3,  "categoria": "concurrencia", "texto": "La sentencia select espera sobre varios canales a la vez y ejecuta el primer caso que esté listo." },
+  { "id": 4,  "categoria": "concurrencia", "texto": "sync.WaitGroup sirve para esperar a que un grupo de goroutines termine antes de continuar con el programa." },
+  { "id": 5,  "categoria": "concurrencia", "texto": "Un sync.Mutex protege una variable compartida para que solo una goroutine pueda modificarla en cada momento." },
+
+  { "id": 6,  "categoria": "errores", "texto": "En Go los errores son valores: las funciones devuelven un error como último resultado y quien llama debe comprobar si es nil." },
+  { "id": 7,  "categoria": "errores", "texto": "fmt.Errorf con el verbo %w envuelve un error original añadiendo contexto sin perder la causa." },
+  { "id": 8,  "categoria": "errores", "texto": "errors.Is comprueba si en la cadena de errores envueltos aparece un error concreto, como os.ErrNotExist." },
+  { "id": 9,  "categoria": "errores", "texto": "panic detiene la ejecución normal del programa y recover, usado dentro de un defer, permite capturarlo y seguir." },
+  { "id": 10, "categoria": "errores", "texto": "La sentencia defer pospone una llamada hasta que la función termina y se usa a menudo para cerrar ficheros o conexiones." },
+
+  { "id": 11, "categoria": "tipos", "texto": "Una interfaz en Go se satisface de forma implícita: cualquier tipo que implemente sus métodos la cumple sin declararlo." },
+  { "id": 12, "categoria": "tipos", "texto": "Los structs agrupan campos con nombre y son la forma habitual de modelar datos en Go, ya que no existen las clases." },
+  { "id": 13, "categoria": "tipos", "texto": "Desde Go 1.18 los genéricos permiten escribir funciones con parámetros de tipo restringidos por constraints." },
+  { "id": 14, "categoria": "tipos", "texto": "Un slice es una vista dinámica sobre un array subyacente, con longitud y capacidad que crece al usar append." },
+  { "id": 15, "categoria": "tipos", "texto": "Los mapas almacenan pares clave-valor y su orden de iteración no está garantizado entre ejecuciones." },
+
+  { "id": 16, "categoria": "testing", "texto": "Los tests en Go se escriben en ficheros terminados en _test.go con funciones que reciben un *testing.T." },
+  { "id": 17, "categoria": "testing", "texto": "Los table-driven tests recorren una lista de casos con entradas y salidas esperadas dentro de un único test." },
+  { "id": 18, "categoria": "testing", "texto": "Las funciones Benchmark reciben un *testing.B y miden cuánto tarda en ejecutarse un fragmento de código." },
+  { "id": 19, "categoria": "testing", "texto": "go test -cover muestra el porcentaje de código que queda cubierto por las pruebas del paquete." },
+  { "id": 20, "categoria": "testing", "texto": "El flag -race de go test detecta accesos simultáneos no sincronizados a la misma memoria desde varias goroutines." },
+
+  { "id": 21, "categoria": "herramientas", "texto": "go mod init crea el fichero go.mod, que declara el nombre del módulo y las versiones de sus dependencias." },
+  { "id": 22, "categoria": "herramientas", "texto": "gofmt formatea el código fuente con un estilo único, de modo que todo el código Go tiene el mismo aspecto." },
+  { "id": 23, "categoria": "herramientas", "texto": "go build compila el programa en un único binario estático que se puede copiar a otra máquina sin instalar nada." },
+  { "id": 24, "categoria": "herramientas", "texto": "Con las variables GOOS y GOARCH se puede compilar para otro sistema operativo o arquitectura desde el mismo equipo." },
+  { "id": 25, "categoria": "herramientas", "texto": "go vet analiza el código en busca de errores sospechosos, como formatos de Printf que no coinciden con los argumentos." },
+
+  { "id": 26, "categoria": "web", "texto": "El paquete net/http de la librería estándar permite levantar un servidor HTTP con muy pocas líneas de código." },
+  { "id": 27, "categoria": "web", "texto": "Desde Go 1.22 el enrutador de net/http admite métodos y parámetros en las rutas, como GET /usuarios/{id}." },
+  { "id": 28, "categoria": "web", "texto": "encoding/json convierte structs a JSON y viceversa usando etiquetas en los campos para indicar el nombre de cada clave." },
+  { "id": 29, "categoria": "web", "texto": "Un middleware HTTP en Go es una función que envuelve un http.Handler para añadir lógica como logs o autenticación." },
+  { "id": 30, "categoria": "web", "texto": "context.Context propaga plazos y cancelaciones a lo largo de una petición para no seguir trabajando si el cliente se desconecta." }
+]
