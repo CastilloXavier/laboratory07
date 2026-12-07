@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "categoria": "tecnologia",
+    "texto": "Los ordenadores cuánticos utilizan cúbits que pueden representar varios estados a la vez, lo que acelera ciertos cálculos complejos."
+  },
+  {
+    "id": 2,
+    "categoria": "tecnologia",
+    "texto": "Una contraseña segura debe combinar letras, números y símbolos, y no debería reutilizarse en distintos servicios."
+  },
+  {
+    "id": 3,
+    "categoria": "tecnologia",
+    "texto": "Los teléfonos móviles actuales incorporan chips dedicados a ejecutar modelos de inteligencia artificial sin conexión a internet."
+  },
+  {
+    "id": 4,
+    "categoria": "tecnologia",
+    "texto": "La computación en la nube permite alquilar servidores bajo demanda en lugar de comprar y mantener hardware propio."
+  },
+  {
+    "id": 5,
+    "categoria": "tecnologia",
+    "texto": "Las baterías de iones de litio pierden capacidad con el tiempo, sobre todo si se cargan con frecuencia hasta el cien por cien."
+  },
+  {
+    "id": 6,
+    "categoria": "deportes",
+    "texto": "El maratón tiene una distancia oficial de 42,195 kilómetros y exige meses de entrenamiento progresivo."
+  },
+  {
+    "id": 7,
+    "categoria": "deportes",
+    "texto": "En el baloncesto, un lanzamiento desde fuera de la línea de triple vale tres puntos."
+  },
+  {
+    "id": 8,
+    "categoria": "deportes",
+    "texto": "Estirar después de hacer ejercicio ayuda a mantener la flexibilidad de los músculos y las articulaciones."
+  },
+  {
+    "id": 9,
+    "categoria": "deportes",
+    "texto": "El ciclismo de montaña combina resistencia física con habilidad técnica para bajar por senderos con piedras y raíces."
+  },
+  {
+    "id": 10,
+    "categoria": "deportes",
+    "texto": "La natación es un deporte de bajo impacto que trabaja casi todos los grupos musculares del cuerpo."
+  },
+  {
+    "id": 11,
+    "categoria": "cocina",
+    "texto": "Para una buena paella, el arroz no se remueve una vez añadido el caldo, así se forma el socarrat en el fondo."
+  },
+  {
+    "id": 12,
+    "categoria": "cocina",
+    "texto": "La masa madre es una mezcla fermentada de harina y agua que sustituye a la levadura comercial al hacer pan."
+  },
+  {
+    "id": 13,
+    "categoria": "cocina",
+    "texto": "Cocinar las verduras al vapor conserva mejor sus vitaminas que hervirlas en abundante agua."
+  },
+  {
+    "id": 14,
+    "categoria": "cocina",
+    "texto": "El risotto se prepara añadiendo caldo caliente poco a poco mientras se remueve el arroz para liberar el almidón."
+  },
+  {
+    "id": 15,
+    "categoria": "cocina",
+    "texto": "Un buen cuchillo de cocina bien afilado es más seguro que uno desafilado, porque resbala menos al cortar."
+  },
+  {
+    "id": 16,
+    "categoria": "salud",
+    "texto": "Dormir entre siete y nueve horas cada noche mejora la memoria, el estado de ánimo y el sistema inmunitario."
+  },
+  {
+    "id": 17,
+    "categoria": "salud",
+    "texto": "Beber suficiente agua a lo largo del día ayuda a regular la temperatura corporal y a prevenir dolores de cabeza."
+  },
+  {
+    "id": 18,
+    "categoria": "salud",
+    "texto": "Lavarse las manos con jabón durante al menos veinte segundos reduce la transmisión de muchas infecciones."
+  },
+  {
+    "id": 19,
+    "categoria": "salud",
+    "texto": "Pasar muchas horas delante de una pantalla puede provocar fatiga visual; conviene descansar la vista cada cierto tiempo."
+  },
+  {
+    "id": 20,
+    "categoria": "salud",
+    "texto": "Una dieta rica en fruta, verdura y legumbres aporta fibra y favorece una buena digestión."
+  },
+  {
+    "id": 21,
+    "categoria": "viajes",
+    "texto": "Viajar en tren entre ciudades europeas suele ser más cómodo que el avión para trayectos de menos de cuatro horas."
+  },
+  {
+    "id": 22,
+    "categoria": "viajes",
+    "texto": "Antes de un viaje internacional conviene comprobar si el destino exige visado o algún tipo de vacuna."
+  },
+  {
+    "id": 23,
+    "categoria": "viajes",
+    "texto": "Kioto es famosa por sus templos antiguos, sus jardines tradicionales y los cerezos en flor en primavera."
+  },
+  {
+    "id": 24,
+    "categoria": "viajes",
+    "texto": "Facturar solo equipaje de mano ahorra tiempo en el aeropuerto y evita el riesgo de perder la maleta."
+  },
+  {
+    "id": 25,
+    "categoria": "viajes",
+    "texto": "Islandia atrae a viajeros que buscan ver auroras boreales, géiseres y cascadas en paisajes volcánicos."
+  },
+  {
+    "id": 26,
+    "categoria": "naturaleza",
+    "texto": "Las abejas son esenciales para la polinización de muchos cultivos y su población está disminuyendo en varias regiones."
+  },
+  {
+    "id": 27,
+    "categoria": "naturaleza",
+    "texto": "Los bosques absorben dióxido de carbono de la atmósfera y ayudan a frenar el calentamiento global."
+  },
+  {
+    "id": 28,
+    "categoria": "naturaleza",
+    "texto": "Las ballenas jorobadas recorren miles de kilómetros cada año entre sus zonas de alimentación y de cría."
+  },
+  {
+    "id": 29,
+    "categoria": "naturaleza",
+    "texto": "Los arrecifes de coral se blanquean cuando el agua del mar se calienta demasiado y expulsan las algas que los alimentan."
+  },
+  {
+    "id": 30,
+    "categoria": "naturaleza",
+    "texto": "En otoño, muchos árboles de hoja caduca cambian de color porque dejan de producir clorofila."
+  }
+]
